@@ -1,0 +1,24 @@
+{
+    "github": {
+        "username": "your_github_username",
+        "token": "your_github_token",
+        "repo_owner": "your_github_username_or_org",
+        "repo_name": "your_actual_repo_name",
+        "repo_url": "your_github_repo_url",
+        "default_branch": "main"
+    },
+    "perplexity": {
+        "api_key": "your_perplexity_api_key",
+        "model": "sonar-pro"
+    },
+    "llm": {
+        "provider": "openai_compatible",
+        "api_key": "your_model_api_key",
+        "base_url": "https://api.deepseek.com",
+        "model": "deepseek-chat",
+        "temperature": 0
+    },
+    "app": {
+        "auto_create_pr": false
+    }
+}
